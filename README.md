@@ -35,7 +35,7 @@ or run `xattr -cr "/Applications/BlockframeAI.app"` once.
 ## Free video and licence
 
 The first video export is free. After that the app needs a licence (one-time purchase, one computer at a time).
-Sales are not open yet; see [blockframeai.com](https://blockframeai.com). Help: support@blockframeai.com
+Buy it at [blockframeai.com](https://blockframeai.com/en#pricing). Help: support@blockframeai.com
 
 ## Verify downloads
 
