@@ -18,19 +18,17 @@ This repository only hosts the installers. Get them from **[Releases](../../rele
 
 **Linux (x86_64, AppImage)**
 ```bash
-chmod +x BlockframeAI-0.2.0-linux-x86_64.AppImage
-./BlockframeAI-0.2.0-linux-x86_64.AppImage
+chmod +x BlockframeAI-0.2.1-linux-x86_64.AppImage
+./BlockframeAI-0.2.1-linux-x86_64.AppImage
 ```
 If it complains about FUSE: `sudo apt install libfuse2`, or run it with `--appimage-extract-and-run`.
 
-**Windows (x64)** — run `BlockframeAI-0.2.0-win-x64.exe`.
+**Windows (x64)** — run `BlockframeAI-0.2.1-win-x64.exe`.
 The installer is **not code-signed yet**, so Windows SmartScreen shows a warning: click *More info → Run anyway*.
 
-**macOS (Apple Silicon)** — open `BlockframeAI-0.2.0-mac-arm64.dmg` and drag the app to Applications.
-The app is **not signed or notarized yet**, so macOS blocks the first launch. Right-click the app → *Open*,
-or run `xattr -cr "/Applications/BlockframeAI.app"` once.
+**macOS**: not available yet. The Mac version is being tested, so please don't buy the app for a Mac for now.
 
-> The Windows and macOS builds of v0.2.0 are early, untested and unsigned. The Linux AppImage is the tested build.
+> The Windows build is early, unsigned and not tested on a real PC yet. The Linux AppImage is the tested build.
 
 ## Free video and licence
 
